@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EKKA DUBAI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url('https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+}
+
+.container{
+    width:95%;
+    max-width:700px;
+    padding:20px;
+}
+
+.logo{
+    width:130px;
+    height:130px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+h1{
+    font-size:52px;
+    font-weight:800;
+    margin-bottom:20px;
+    text-shadow:0 3px 10px rgba(0,0,0,.5);
+}
+
+.telegram-btn,
+.bottom-btn{
+    display:inline-block;
+    background:#11a8f5;
+    color:white;
+    text-decoration:none;
+    padding:16px 35px;
+    border-radius:50px;
+    font-weight:700;
+    font-size:20px;
+    transition:.3s;
+    position:relative;
+    animation:
+    floatBtn 2s ease-in-out infinite,
+    pulse 1.8s infinite;
+}
+
+.telegram-btn{
+    margin-bottom:25px;
+}
+
+.bottom-btn{
+    padding:18px 40px;
+    font-size:22px;
+}
+
+.telegram-btn:hover,
+.bottom-btn:hover{
+    transform:scale(1.08);
+}
+
+.title-box{
+    background:white;
+    color:black;
+    padding:18px;
+    border-radius:60px;
+    font-size:22px;
+    font-weight:800;
+    margin-bottom:25px;
+}
+
+.features{
+    font-size:18px;
+    font-weight:600;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+.features div{
+    margin:8px 0;
+}
+
+/* Floating Animation */
+@keyframes floatBtn{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-8px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/* Pulse Glow Animation */
+@keyframes pulse{
+    0%{
+        box-shadow:0 0 0 0 rgba(17,168,245,0.7);
+    }
+    70%{
+        box-shadow:0 0 0 20px rgba(17,168,245,0);
+    }
+    100%{
+        box-shadow:0 0 0 0 rgba(17,168,245,0);
+    }
+}
+
+@media(max-width:768px){
+
+h1{
+    font-size:34px;
+}
+
+.telegram-btn,
+.bottom-btn{
+    width:100%;
+    font-size:18px;
+}
+
+.features{
+    font-size:16px;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Logo -->
+    <img src="ekkadubai.jpg" class="logo" alt="Logo">
+
+    <h1>EKKA DUBAI</h1>
+
+    <a href="https://t.me/+4L9TRq8LRqA0NmU1" class="telegram-btn">
+        JOIN MY TELEGRAM CHANNEL
+    </a>
+
+    <div class="title-box">
+        🏆 BEST CRICKET PREDICTIONS
+    </div>
+
+    <div class="features">
+        <div>📌 Daily Match Predictions</div>
+        <div>⚽ Cricket, Football & Tennis Coverage</div>
+        <div>🎯 High Accuracy Tips</div>
+        <div>🚀 Trusted by 1000+ Members</div>
+        <div>💯 Absolutely Free</div>
+    </div>
+
+    <a href="https://t.me/+4L9TRq8LRqA0NmU1" class="bottom-btn">
+        JOIN MY TELEGRAM CHANNEL →
+    </a>
+
+</div>
+
+</body>
+</html>
